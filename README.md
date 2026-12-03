@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 21222504012
+# Name: Kishore R
+# Date: 01/01/2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1236" height="897" alt="online use case" src="https://github.com/user-attachments/assets/26212a6e-2c59-4e01-89ad-dc2484a9e058" />
 
 
 
@@ -59,11 +60,21 @@ Create detailed charts that…
 
 
 
+<img width="916" height="913" alt="image" src="https://github.com/user-attachments/assets/d6506300-95e3-41e9-aa09-3aff436804c5" />
+
+
+
+
+
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+
+
+
+<img width="890" height="542" alt="image" src="https://github.com/user-attachments/assets/976ee974-2e76-4958-8a5f-9ebaa5fcfaa9" />
 
 
 
@@ -78,6 +89,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1117" height="783" alt="online package" src="https://github.com/user-attachments/assets/38e0015d-bcdf-4227-acdb-18884013b746" />
 
 
 
@@ -95,6 +107,10 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+
+
+
+<img width="1098" height="801" alt="online activty" src="https://github.com/user-attachments/assets/990b2927-5942-477c-b267-2d816fdf9b91" />
 
 
 
@@ -118,6 +134,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="1362" height="975" alt="image" src="https://github.com/user-attachments/assets/adfc359c-335a-443c-9e49-355e690df77c" />
 
 
 
